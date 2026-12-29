@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="#222e26">
+<circle cx="80" cy="80" r="77" fill="none" stroke="#222e26" stroke-width="3"/>
+<defs><path id="arc" d="M17 81a63 63 0 0 1 126 0"/></defs>
+<text font-family="Arial" font-weight="bold" font-size="12" letter-spacing="1"><textPath href="#arc" startOffset="50%" text-anchor="middle">ДАГЕСТАНСКАЯ КУХНЯ</textPath></text>
+<path d="M14 92 44 59 51 65 73 38 94 65 106 52 146 93 118 82 105 60 111 80 96 74 88 86 73 49 67 70 60 68 45 87 43 68 35 84ZM90 33q9-2 14 4 6-4 16 1-12-2-17 5-3-7-13-10M21 98Q43 84 80 95T140 96Q121 115 79 102T21 98M33 106Q51 99 76 107T125 110Q105 122 73 111T33 106"/>
+<text x="80" y="136" font-family="Georgia" font-size="21" font-weight="bold" text-anchor="middle">КОЙСУ</text></svg>
