@@ -36,9 +36,9 @@ function menuSection(m,v){
  <p class="note">Цены из <a href="${v.map}menu/" ${external}>меню на Яндекс Картах</a>. Подача может отличаться.</p></section>
  <dialog class="viewer" aria-labelledby="dishName"><button class="dismiss" data-close autofocus aria-label="Закрыть">${icon('close')}</button><div class="detail-body" aria-live="polite"></div><div class="dish-controls">${controls('browse')}</div></dialog>`
 }
-export function page({brand,venue:v,menu:m,reviews},policy){
+export function page({brand,venue:v,menu:m,reviews},policy,stylesheetVersion){
  const call=`<a class="call" href="${telephone(v)}">${icon('phone')}${v.phone}</a>`
- return `<!doctype html><html lang="ru" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="${policy}"><meta name="robots" content="noindex"><title>${brand} — дагестанская кухня в Коммунарке</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="style.css"><script defer src="site.js"></script></head>
+ return `<!doctype html><html lang="ru" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="${policy}"><meta name="robots" content="noindex"><title>${brand} — дагестанская кухня в Коммунарке</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="style.css?v=${stylesheetVersion}"><script defer src="site.js"></script></head>
  <body id="top"><a class="skip" href="#menu">К меню</a><header class="masthead"><a href="#top" aria-label="${brand}, в начало">${mark}</a>${call}<button class="nav-toggle" aria-label="Открыть навигацию" aria-expanded="false" aria-controls="primary">${icon('bars')}${icon('close')}</button><nav id="primary">${nav}</nav></header>
  <main><div class="intro"><section class="title"><div class="heading"><div class="kicker">Дагестанская кухня</div><h1>${brand}</h1>
  <a class="address" href="#contacts">${icon('pin')}${v.address}</a><p>${v.hours}</p>

@@ -9,7 +9,7 @@ test('Публичные ресурсы и ссылки',()=>{
  else if(url.startsWith('tel:'))assert.equal(url,'tel:+79850562606')
  else if(url==='https://www.openstreetmap.org/copyright')continue
  else if(url.startsWith('https:'))assert.match(url,/^https:\/\/yandex\.ru\/maps\/(org\/koisu\/158493188577\/(menu\/|reviews\/)?|\?rtext=~55.568335%2C37.488859&amp;rtt=auto)$/)
- else assert(files.has(url),url)
+ else assert(files.has(url.split('?')[0]),url)
  }
  assert(!/terra|mari|teppa|куприна|106854319655/i.test(html))
  assert(!files.has('content.json'))
