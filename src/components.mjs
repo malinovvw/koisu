@@ -46,7 +46,10 @@ export function page({brand,venue:v,menu:m,reviews},policy){
  ${gallery(Object.keys(m.categories),m.categories)}</div>
  ${menuSection(m,v)}
  <section id="reviews" class="block"><div class="row"><h2>Отзывы гостей</h2><a href="${v.map}reviews/" ${external}>Все отзывы на Яндекс Картах ${arrow}</a></div><div class="quotes">${reviews.map(([n,t])=>`<figure><blockquote>«${t}»</blockquote><figcaption>${n}</figcaption></figure>`).join('')}</div></section>
- <section class="block details" id="contacts"><div><h2>Контакты</h2><address>${v.address} <button aria-label="Скопировать адрес" data-copy="${v.address}" data-success="Адрес скопирован" data-fail="Скопируйте адрес вручную">${icon('copy')}${icon('check')}</button></address><div role="status" class="message"></div>${call}<p>${v.hours}</p><small>В праздники уточняйте часы работы по телефону.</small></div>
- <div class="links"><a class="cta" href="${v.route}" ${external}>Построить маршрут ${arrow}</a><a href="${v.map}" ${external}>Открыть в Яндекс Картах ${arrow}</a><button disabled>Канал в Telegram · макет</button></div></section></main>
+ <section class="block details" id="contacts"><div class="reach"><div><h2>Контакты</h2>
+ <address><div>${icon('pin')}<div><a href="${v.map}" ${external}>${v.address.replace(', ул.', ',<br>ул.')}</a> <button aria-label="Скопировать адрес" data-copy="${v.address}" data-success="Адрес скопирован" data-fail="Скопируйте адрес вручную">${icon('copy')}${icon('check')}</button></div></div>
+ <div>${icon('clock')}${v.hours}</div>${call}</address><div role="status" class="message"></div>
+ <div class="links"><a class="cta" href="${v.map}" ${external}>Открыть в Яндекс Картах</a><a href="${v.route}" ${external}>Построить маршрут</a><button disabled>Канал в Telegram · макет</button></div></div>
+ <div class="map"><a href="${v.map}" ${external} aria-label="Койсу на Яндекс Картах"><img src="assets/park.svg" alt="Улица Липовый Парк, дом 7"><span>${mark}</span></a><a href="https://www.openstreetmap.org/copyright" ${external}>© OpenStreetMap contributors</a></div></div></section></main>
  <footer><a href="#top">${mark}${brand} ↑</a><small>Фото из карточки «Койсу» на Яндекс Картах. Горы — иллюстрация ИИ. Эмблема — эскиз.</small></footer></body></html>`
 }
