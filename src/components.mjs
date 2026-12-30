@@ -51,5 +51,5 @@ export function page({brand,venue:v,menu:m,reviews},policy,stylesheetVersion){
  <div>${icon('clock')}${v.hours}</div>${call}</address><div role="status" class="message"></div>
  <div class="links"><a class="cta" href="${v.map}" ${external}>Открыть в Яндекс Картах</a><a href="${v.route}" ${external}>Построить маршрут</a><button disabled>Канал в Telegram · макет</button></div></div>
  <div class="map"><a href="${v.map}" ${external} aria-label="Койсу на Яндекс Картах"><img src="assets/park.svg" alt="Улица Липовый Парк, дом 7"><span>${mark}</span></a><a href="https://www.openstreetmap.org/copyright" ${external}>© OpenStreetMap contributors</a></div></div></section></main>
- <footer><a href="#top">${mark}${brand} ↑</a><small>Фото из карточки «Койсу» на Яндекс Картах. Горы — иллюстрация ИИ. Эмблема — эскиз.</small></footer></body></html>`
+ <footer><a href="#top">${mark}${brand} ↑</a><small>Фото из карточки «Койсу» на Яндекс Картах. Website concept by MLV.</small></footer></body></html>`
 }
