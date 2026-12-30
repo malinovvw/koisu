@@ -39,7 +39,11 @@ function menuSection(m,v){
 export function page({brand,venue:v,menu:m,reviews},policy,stylesheetVersion){
  const call=`<a class="call" href="${telephone(v)}">${icon('phone')}${v.phone}</a>`
  return `<!doctype html><html lang="ru" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="${policy}"><meta name="robots" content="noindex"><title>${brand} — дагестанская кухня в Коммунарке</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="style.css?v=${stylesheetVersion}"><script defer src="site.js"></script></head>
- <body id="top"><a class="skip" href="#menu">К меню</a><header class="masthead"><a href="#top" aria-label="${brand}, в начало">${mark}</a>${call}<button class="nav-toggle" aria-label="Открыть навигацию" aria-expanded="false" aria-controls="primary">${icon('bars')}${icon('close')}</button><nav id="primary">${nav}</nav></header>
+ <body id="top"><a class="skip" href="#menu">К меню</a>
+ <section class="mobile-cover" aria-labelledby="cover-name">
+   <h1 id="cover-name">${brand}</h1>
+ </section>
+ <header class="masthead"><a href="#top" aria-label="${brand}, в начало">${mark}</a>${call}<button class="nav-toggle" aria-label="Открыть навигацию" aria-expanded="false" aria-controls="primary">${icon('bars')}${icon('close')}</button><nav id="primary">${nav}</nav></header>
  <main><div class="intro"><section class="title"><div class="heading"><div class="kicker">Дагестанская кухня</div><h1>${brand}</h1>
  <a class="address" href="#contacts">${icon('pin')}${v.address}</a><p>${v.hours}</p>
  <div class="actions"><a href="#menu" class="cta">Смотреть меню ${arrow}</a><a href="${v.route}" ${external}>Как добраться ${arrow}</a></div></div><img class="valley" src="assets/valley.webp" alt="Художественная иллюстрация горной долины, созданная ИИ"></section>

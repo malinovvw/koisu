@@ -115,19 +115,33 @@ h1{font-size:12vw}
 .map a:last-child{position:absolute;bottom:0;right:0;background:var(--paper);font-size:12px;padding:3px 8px;min-height:24px}
 @media(min-width:900px){.reach{grid-template-columns:42fr 54fr;gap:4%}.reach>div:first-child{padding-left:2vw}}
 
-@media (width < 900px) {
-  .title {
-    min-height: calc(100vh - var(--bar));
-    min-height: calc(100dvh - var(--bar));
+.mobile-cover { display: none; }
+
+@media (max-width: 899.98px) {
+  .mobile-cover {
+    display: grid;
+    height: 100vh;
+    height: 100dvh;
+    background: #f4efe3 url('assets/portrait.webp') center bottom / 100% 100% no-repeat;
+    background-blend-mode: multiply;
+    grid-template-rows: 32% 1fr;
+    align-items: center;
+    justify-items: center;
   }
-  .heading {
-    flex: none;
+  .mobile-cover h1 {
     margin: 0;
+    font-size: min(24vw, 22vh);
+    font-size: min(24vw, 22dvh);
   }
-  .valley {
-    flex: 1 0 0px;
-    min-height: 100px;
-    object-fit: cover;
-    object-position: center;
+  .heading h1, .title .valley { display: none; }
+  .heading { padding: 32px 12px; }
+  .kicker { margin-bottom: 16px; }
+}
+
+@media (max-width: 899.98px) and (min-aspect-ratio: 4/5) {
+  .mobile-cover {
+    background-image: url('assets/valley.webp');
+    background-size: 100% 73%;
+    grid-template-rows: 37% 1fr;
   }
 }
