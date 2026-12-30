@@ -114,3 +114,20 @@ h1{font-size:12vw}
 .map span img{transform:rotate(-45deg);filter:brightness(0) invert(1);width:74%;height:auto}
 .map a:last-child{position:absolute;bottom:0;right:0;background:var(--paper);font-size:12px;padding:3px 8px;min-height:24px}
 @media(min-width:900px){.reach{grid-template-columns:42fr 54fr;gap:4%}.reach>div:first-child{padding-left:2vw}}
+
+@media (width < 900px) {
+  .title {
+    min-height: calc(100vh - var(--bar));
+    min-height: calc(100dvh - var(--bar));
+  }
+  .heading {
+    flex: none;
+    margin: 0;
+  }
+  .valley {
+    flex: 1 0 0px;
+    min-height: 100px;
+    object-fit: cover;
+    object-position: center;
+  }
+}
