@@ -37,7 +37,7 @@ const {chromium}=require('playwright-core'),axe=require('axe-core'),assert=requi
  await p.click('[data-copy]')
  await p.waitForSelector('.success',{timeout:2500})
  assert.equal(await p.evaluate(()=>navigator.clipboard.readText()),require('../content.json').venue.address)
- assert(await p.isDisabled('.links button'))
+ assert.equal(await p.getByRole('link',{name:'Наш Telegram-канал'}).getAttribute('href'),require('../content.json').venue.telegram)
  console.log(width,'passed')
  await p.close()
  }

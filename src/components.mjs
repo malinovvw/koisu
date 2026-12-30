@@ -49,7 +49,9 @@ export function page({brand,venue:v,menu:m,reviews},policy,stylesheetVersion){
  <section class="block details" id="contacts"><div class="reach"><div><h2>Контакты</h2>
  <address><div>${icon('pin')}<div><a href="${v.map}" ${external}>${v.address.replace(', ул.', ',<br>ул.')}</a> <button aria-label="Скопировать адрес" data-copy="${v.address}" data-success="Адрес скопирован" data-fail="Скопируйте адрес вручную">${icon('copy')}${icon('check')}</button></div></div>
  <div>${icon('clock')}${v.hours}</div>${call}</address><div role="status" class="message"></div>
- <div class="links"><a class="cta" href="${v.map}" ${external}>Открыть в Яндекс Картах</a><a href="${v.route}" ${external}>Построить маршрут</a><button disabled>Канал в Telegram · макет</button></div></div>
+ <div class="links"><a class="cta" href="${v.map}" ${external}>Открыть в Яндекс Картах</a>
+   <a class="cta" href="${v.telegram}" ${external}>Наш Telegram-канал</a>
+   <a href="${v.route}" ${external}>Построить маршрут</a></div></div>
  <div class="map"><a href="${v.map}" ${external} aria-label="Койсу на Яндекс Картах"><img src="assets/park.svg" alt="Улица Липовый Парк, дом 7"><span>${mark}</span></a><a href="https://www.openstreetmap.org/copyright" ${external}>© OpenStreetMap contributors</a></div></div></section></main>
  <footer><a href="#top">${mark}${brand} ↑</a><small>Фото из карточки «Койсу» на Яндекс Картах. Website concept by MLV.</small></footer></body></html>`
 }
